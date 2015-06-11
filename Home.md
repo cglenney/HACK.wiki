@@ -21,6 +21,7 @@ OUTPUT: "What is your name?"
 INPUT: User writes in their name X 
 OUTPUT: "Hello X" 
 Important Concepts: interactive vs batch mode, functions
+
 [HINT](http://127.0.0.1:11069/library/base/html/readline.html) and [HINT](http://127.0.0.1:28790/library/base/html/cat.html)
 
 * Task 2: Flow chart
