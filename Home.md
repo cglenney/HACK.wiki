@@ -1,3 +1,25 @@
 Welcome to the HACK wiki!
 
-Summer 2015 schedule: 
+GOAL: Write a dumb elevator program 
+
+Create an elevator simulation program in R. A basic elevator will do the following: take an input from the user (# of floors) and run the elevator simulation (using a random number generator) to write an output. Writing this program will involve: 
+
+- Taking input from user 
+- Writing output 
+- Generating random numbers and random inputs 
+- Exploring data structures: how to store data (eg list, table, tree)
+
+! Summer 2015 schedule: 
+
+!! WEEK ONE: 
+
+* Task 1: Inputs and outputs 
+Write a program in R that does the following:
+OUTPUT: "What is your name?"
+INPUT: User writes in their name X 
+OUTPUT: "Hello X" 
+
+* Task 2: Flow chart
+Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program 
+
+!! WEEK TWO
