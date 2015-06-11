@@ -20,7 +20,7 @@ Write a program in R that does the following:
 OUTPUT: "What is your name?"
 INPUT: User writes in their name X 
 OUTPUT: "Hello X" 
-Important Concepts: interactive vs batch mode, functions, 
+Important Concepts: interactive vs batch mode, functions, and a [HINT](http://127.0.0.1:11069/library/base/html/readline.html)
 
 * Task 2: Flow chart
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
