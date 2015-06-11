@@ -9,6 +9,8 @@ Create an elevator simulation program in R. A basic elevator will do the followi
 - Generating random numbers and random inputs 
 - Exploring data structures: how to store data (eg list, table, tree)
 
+A great introductory R resource is [here.](http://www.programiz.com/r-programming)
+
 # Summer 2015 schedule: 
 
 ## WEEK ONE: 
