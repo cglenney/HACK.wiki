@@ -21,6 +21,6 @@ OUTPUT: "Hello X"
 
 * Task 2: Flow chart
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
-See a flow chart example here. 
+See a flow chart example [here.](http://www.bing.com/images/search?q=computer+science+flow+chart+introduction&view=detailv2&&&id=C7E086DC151E612C3CE92A62D4D80024FF88DADF&selectedIndex=0&ccid=qf9VqvhJ&simid=608013979250460712&thid=JN.7JcRZCDcbLfITk46yqlfkQ&ajaxhist=0)
 
 ## WEEK TWO
