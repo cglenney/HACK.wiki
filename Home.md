@@ -20,6 +20,7 @@ INPUT: User writes in their name X
 OUTPUT: "Hello X" 
 
 * Task 2: Flow chart
-Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program 
+Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
+See a flow chart example here. 
 
 ## WEEK TWO
