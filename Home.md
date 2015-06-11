@@ -9,9 +9,9 @@ Create an elevator simulation program in R. A basic elevator will do the followi
 - Generating random numbers and random inputs 
 - Exploring data structures: how to store data (eg list, table, tree)
 
-! Summer 2015 schedule: 
+# Summer 2015 schedule: 
 
-!! WEEK ONE: 
+## WEEK ONE: 
 
 * Task 1: Inputs and outputs 
 Write a program in R that does the following:
@@ -22,4 +22,4 @@ OUTPUT: "Hello X"
 * Task 2: Flow chart
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program 
 
-!! WEEK TWO
+## WEEK TWO
