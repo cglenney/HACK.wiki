@@ -27,3 +27,9 @@ Draw a rough elevator schematic of what factors you need to consider for buildin
 See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_science/images/d/da/If_elseif_else_flow_chart.png)
 
 ## WEEK TWO
+
+## WEEK X 
+
+* Task 1: building a queue
+[Helpful reading here] http://www.cise.ufl.edu/~fishwick/cap4800/class_notes/Lecture%2035%20(Queuing%20Models).pdf  
+
