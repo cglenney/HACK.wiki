@@ -38,6 +38,7 @@ Write a program in R that does the following:
 OUTPUT: "Random number range?"
 INPUT: User writes numbers x-y 
 OUTPUT: "1 number x-y" 
+
 Important concepts: [HINT] (http://www.inside-r.org/howto/how-generate-random-number-r) 
 
 ## WEEK X: Data structure
