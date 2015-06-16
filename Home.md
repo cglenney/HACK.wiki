@@ -55,7 +55,7 @@ OUTPUT: spits out one number between lower and upper bound given.
 
 Important concepts: [HINT] (http://www.inside-r.org/howto/how-generate-random-number-r) 
 
-* Task 2: Generate a list of random numbers. 
+* Task 2: Generate a list of 10 random numbers called "Rando" from the lower and upper bounds given. 
 
 Important concepts: 
 
