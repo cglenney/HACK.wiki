@@ -36,7 +36,8 @@ Important Concepts: interactive vs batch mode, functions ([HINT](http://127.0.0.
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
 See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_science/images/d/da/If_elseif_else_flow_chart.png)
 
-## WEEK TWO: Fun with random numbers!
+## WEEK TWO: Fun with random numbers! And lists!! 
+
 * Task 1: Random number program 
 Write a program in R that does the following:
 
@@ -53,6 +54,10 @@ INPUT: User enters upper bound
 OUTPUT: spits out one number between lower and upper bound given. 
 
 Important concepts: [HINT] (http://www.inside-r.org/howto/how-generate-random-number-r) 
+
+* Task 2: Generate a list of random numbers. 
+
+Important concepts: 
 
 ## WEEK X: Data structure
 
