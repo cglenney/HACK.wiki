@@ -42,9 +42,15 @@ Write a program in R that does the following:
 
 OUTPUT: "Random number range?"
 
-INPUT: User writes numbers x-y 
+OUTPUT: "Lower bound"
 
-OUTPUT: "1 number x-y" 
+INPUT: User enters lower bound 
+
+OUTPUT: "Upper bound"
+
+INPUT: User enters upper bound
+
+OUTPUT: spits out one number between lower and upper bound given. 
 
 Important concepts: [HINT] (http://www.inside-r.org/howto/how-generate-random-number-r) 
 
