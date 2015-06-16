@@ -31,5 +31,5 @@ See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_scienc
 ## WEEK X 
 
 * Task 1: building a queue
-[Helpful reading here] (http://www.cise.ufl.edu/~fishwick/cap4800/class_notes/Lecture%2035%20(Queuing%20Models).pdf)
+[(Helpful reading here)] (http://www.cise.ufl.edu/~fishwick/cap4800/class_notes/Lecture%2035%20(Queuing%20Models).pdf)
 
