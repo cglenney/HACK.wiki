@@ -26,9 +26,10 @@ Write a program in R that does the following:
 OUTPUT: "What is your name?"
 INPUT: User writes in their name X 
 OUTPUT: "Hello X" 
+
 Important Concepts: interactive vs batch mode, functions ([HINT](http://127.0.0.1:11069/library/base/html/readline.html) and [HINT](http://127.0.0.1:28790/library/base/html/cat.html))
 
-* Task 2: Flow chart
+* Task 2: Flow chart. 
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
 See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_science/images/d/da/If_elseif_else_flow_chart.png)
 
