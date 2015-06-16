@@ -38,7 +38,7 @@ See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_scienc
 
 ## WEEK TWO: Fun with random numbers! And lists!! 
 
-* Task 1: Random number program 
+* Task 1: Random number program. 
 Write a program in R that does the following:
 
 OUTPUT: "Random number range?"
