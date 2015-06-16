@@ -24,11 +24,11 @@ A great introductory R resource is [here](http://www.programiz.com/r-programming
 * Task 1: Inputs and outputs.
 Write a program in R that does the following:
 
-** OUTPUT: "What is your name?"
+OUTPUT: "What is your name?"
 
-** INPUT: User writes in their name X 
+INPUT: User writes in their name X 
 
-** OUTPUT: "Hello X" 
+OUTPUT: "Hello X" 
 
 Important Concepts: interactive vs batch mode, functions ([HINT](http://127.0.0.1:11069/library/base/html/readline.html) and [HINT](http://127.0.0.1:28790/library/base/html/cat.html))
 
