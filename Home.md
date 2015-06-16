@@ -11,6 +11,12 @@ Create an elevator simulation program in R. A basic elevator will do the followi
 
 A great introductory R resource is [here](http://www.programiz.com/r-programming) and [here](http://cran.r-project.org/doc/manuals/R-intro.html) . 
 
+# List of topics to cover:
+
+* The basics: build a flow chart, write a simple input/output R program
+* Learn to generate random numbers 
+* Data structures: build a queue
+
 # Summer 2015 schedule: 
 
 ## WEEK ONE: The basics
