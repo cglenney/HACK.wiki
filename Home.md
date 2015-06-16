@@ -32,7 +32,13 @@ Important Concepts: interactive vs batch mode, functions ([HINT](http://127.0.0.
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
 See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_science/images/d/da/If_elseif_else_flow_chart.png)
 
-## WEEK TWO
+## WEEK TWO: Fun with random numbers!
+* Task 1: Random number program 
+Write a program in R that does the following:
+OUTPUT: "Random number range?"
+INPUT: User writes numbers x-y 
+OUTPUT: "1 number x-y" 
+
 
 ## WEEK X: Data structure
 
