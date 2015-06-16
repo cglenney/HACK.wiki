@@ -13,7 +13,7 @@ A great introductory R resource is [here](http://www.programiz.com/r-programming
 
 # Summer 2015 schedule: 
 
-## WEEK ONE: 
+## WEEK ONE: The basics
 
 * Task 1: Inputs and outputs 
 Write a program in R that does the following:
@@ -28,8 +28,8 @@ See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_scienc
 
 ## WEEK TWO
 
-## WEEK X 
+## WEEK X: Data structure
 
-* Task 1: building a queue
-[(Helpful reading here)] (http://www.cise.ufl.edu/~fishwick/cap4800/class_notes/Lecture%2035%20(Queuing%20Models).pdf)
+* Task 1: read about building a queue
+([Helpful reading here] (http://www.cise.ufl.edu/~fishwick/cap4800/class_notes/Lecture%2035%20(Queuing%20Models).pdf) and [here] (http://www.cs.bu.edu/teaching/c/queue/array/types.html))
 
