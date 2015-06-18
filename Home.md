@@ -36,6 +36,10 @@ Important Concepts: interactive vs batch mode, functions ([HINT](http://127.0.0.
 Draw a rough elevator schematic of what factors you need to consider for building a simple elevator program. 
 See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_science/images/d/da/If_elseif_else_flow_chart.png)
 
+### Questions
+
+* Readline command is an interactive command. What are other examples of interactive commands? When are they most useful? 
+
 ## WEEK TWO: Fun with random numbers! And lists!! 
 
 * Task 1: Random number program. 
