@@ -40,6 +40,8 @@ See a flow chart example [here.](http://cs.nyu.edu/~amos/courses/computer_scienc
 
 * Readline command is an interactive command. What are other examples of interactive commands? When are they most useful? 
 
+* Have to run line by line or it breaks 
+
 ## WEEK TWO: Fun with random numbers! And lists!! 
 
 * Task 1: Random number program. 
